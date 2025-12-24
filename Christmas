@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Merry Christmas Anushka ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #8b0000, #c31432);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    padding: 35px 30px;
+    border-radius: 18px;
+    max-width: 420px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+    animation: fadeIn 2s ease;
+    z-index: 2;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3em;
+    margin-bottom: 10px;
+}
+
+p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1em;
+    line-height: 1.7;
+}
+
+.heart {
+    font-size: 2em;
+    margin: 15px 0;
+    animation: pulse 2s infinite;
+}
+
+.from {
+    margin-top: 22px;
+    font-style: italic;
+    font-size: 1.1em;
+}
+
+.surprise {
+    margin-top: 18px;
+    font-size: 1.05em;
+    opacity: 0;
+    transition: opacity 2s ease;
+    color: #ffdede;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+/* Snow */
+.snow {
+    position: absolute;
+    top: -10px;
+    color: white;
+    font-size: 1em;
+    opacity: 0.8;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎄 Merry Christmas Anushka ❤️</h1>
+    <div class="heart">💖✨💖</div>
+
+    <p>
+        This Christmas feels warmer and brighter because of you.
+        You’ve quietly become the most beautiful part of my everyday life.
+    </p>
+
+    <p>
+        Your smile, your presence, and your love mean more to me
+        than I could ever explain in words.
+        You are my favorite gift — today and always.
+    </p>
+
+    <div class="from">
+        With all my heart,<br>
+        — Tarun ❤️
+    </div>
+
+    <div class="surprise" id="surprise">
+        P.S. Every Christmas from now on, I want it to be with you 💫
+    </div>
+</div>
+
+<script>
+// Surprise text
+setTimeout(() => {
+    document.getElementById("surprise").style.opacity = "1";
+}, 3000);
+
+// Snow generator
+for (let i = 0; i < 35; i++) {
+    let snow = document.createElement("div");
+    snow.className = "snow";
+    snow.innerHTML = "❄";
+    snow.style.left = Math.random() * 100 + "vw";
+    snow.style.animationDuration = (Math.random() * 3 + 4) + "s";
+    snow.style.fontSize = (Math.random() * 10 + 10) + "px";
+    document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
